@@ -1,5 +1,12 @@
 # Copyright (C) 2014 The CyanogenMod Project
 #
+# [mocha 2026-12-15] libstagefrighthw.so is not copied from proprietary/ any
+# more. It is built from source by device/xiaomi/mocha/libstagefrighthw, which
+# produces the same file at the same path; shipping both put the 2014 prebuilt
+# over the source build, and that prebuilt predates the VNDK version of the OMX
+# plugin interface the platform binds to, which is why no OMX component ever
+# registered.
+#
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
 # You may obtain a copy of the License at
@@ -133,7 +140,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mocha/proprietary/vendor/bin/ss_status:$(TARGET_COPY_OUT_VENDOR)/bin/ss_status \
     vendor/xiaomi/mocha/proprietary/vendor/lib/drm/libdrmwvmplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib/drm/libdrmwvmplugin.so \
     vendor/xiaomi/mocha/proprietary/vendor/lib/hw/gralloc.tegra.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/gralloc.nvgpu.so \
-    vendor/xiaomi/mocha/proprietary/vendor/lib/hw/hwcomposer.tegra.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/hwcomposer.tegra.so \
+    vendor/xiaomi/mocha/proprietary/vendor/lib/hw/hwcomposer.tegra.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/hwcomposer.tegra_legacy.so \
     vendor/xiaomi/mocha/proprietary/vendor/lib/hw/hdmi_cec.tegra.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/hdmi_cec.tegra.so \
     vendor/xiaomi/mocha/proprietary/vendor/lib/hw/pbc.tegra.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/pbc.tegra.so \
     vendor/xiaomi/mocha/proprietary/vendor/lib/hw/memtrack.tegra.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/memtrack.tegra.so \
@@ -261,7 +268,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mocha/proprietary/vendor/lib/libw.so:$(TARGET_COPY_OUT_VENDOR)/lib/libw.so \
     vendor/xiaomi/mocha/proprietary/vendor/lib/libgov_ui.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgov_ui.so \
     vendor/xiaomi/mocha/proprietary/vendor/lib/libaffinitydaemon.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaffinitydaemon.so \
-    vendor/xiaomi/mocha/proprietary/vendor/lib/libstagefrighthw.so:$(TARGET_COPY_OUT_VENDOR)/lib/libstagefrighthw.so \
     vendor/xiaomi/mocha/proprietary/vendor/lib/libstagefright_hdcp.so:$(TARGET_COPY_OUT_VENDOR)/lib/libstagefright_hdcp.so \
     vendor/xiaomi/mocha/proprietary/vendor/lib/libnvgov_ui.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvgov_ui.so \
     vendor/xiaomi/mocha/proprietary/vendor/lib/libgov_ui.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgov_ui.so \
