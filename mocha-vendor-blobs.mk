@@ -69,7 +69,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mocha/proprietary/vendor/lib/egl/libGLESv2_tegra.so:$(TARGET_COPY_OUT_VENDOR)/lib/egl/libGLESv2_tegra.so \
     vendor/xiaomi/mocha/proprietary/vendor/lib/hw/audio.primary.vendor.tegra.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/audio.primary.vendor.tegra.so \
     vendor/xiaomi/mocha/proprietary/lib/hw/audio_policy.tegra.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/audio_policy.tegra.so \
-    vendor/xiaomi/mocha/proprietary/lib/hw/camera.vendor.tegra.so:system/lib/hw/camera.vendor.tegra.so \
+    vendor/xiaomi/mocha/proprietary/lib/hw/camera.vendor.tegra.so:system/lib/hw/camera.tegra.so \
     vendor/xiaomi/mocha/proprietary/lib/hw/lights.tegra.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/lights.tegra.so \
     vendor/xiaomi/mocha/proprietary/lib/libsensors.lsm6db0.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsensors.lsm6db0.so \
     vendor/xiaomi/mocha/proprietary/lib/libsensors.mpu6515.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsensors.mpu6515.so \
